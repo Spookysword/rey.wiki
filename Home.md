@@ -14,7 +14,7 @@ Graphics
  - `void updateWindow(Window* win)` Handles updating the window, including polling events & general variables within the struct.
  - `void renderWindow(Window win)` Collects every draw call you've made and sends it in a few collective batches.
  - `void closeWindow(Window win)` Closes the Window. Different from deleteWindow, which deletes the Window from memory.
- - `void setWindowFlag(Window win, uint32_t flag, boolean state)` Sets a window flag's state. All the window flags can be found (here)[ ].**WIP WIP WIP WIP WIP WIP**
+ - `void setWindowFlag(Window win, uint32_t flag, boolean state)` Sets a window flag's state. All the window flags can be found (here)[Window-Flags].
  - `Texture newTexture(Window* win, const char* path, int filter)` Loads a texture. Beware that the file path you link is relative to the .exe, so you need to have the resources within your build file.
 Also, don't forget to call deleteTexture when you aren't going to use it anymore, otherwise it could cause memory leaks!
 Also also, if you don't know what to put for filter, you can put either FILTER_NEAREST or FILTER_LINEAR.
