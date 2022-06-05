@@ -20,9 +20,9 @@ Also, don't forget to call deleteTexture when you aren't going to use it anymore
 Also also, if you don't know what to put for filter, you can put either FILTER_NEAREST or FILTER_LINEAR.
 (For reference, when upscaling/downscaling, FILTER_NEAREST can make it look blurry (better for realistic images), and FILTER_LINEAR can make it look pixelated (better for low-pixel images AKA pixel art).
  - `void deleteTexture(Window* win, Texture texture)` Deloads a texture, freeing up the memory it's using.
- - `boolean isKeyDown(Window win, int key)` Checks if a certain key is down. All keys can be found (here)[ ]. **WIP WIP WIP WIP WIP WIP WIP WIP WIP WIP WIP**
+ - `boolean isKeyDown(Window win, int key)` Checks if a certain key is down. All keys can be found [here](Keys).
 Note that this shouldn't be confused with isKeyPressed, which is only valid once on the frame the user clicks.
- - `boolean isKeyPressed(Window win, int key)` Checks if a certain key has been pressed. All keys can be found (here)[ ]. **WIP WIP WIP WIP WIP WIP WIP WIP WIP WIP WIP**
+ - `boolean isKeyPressed(Window win, int key)` Checks if a certain key has been pressed. All keys can be found [here](Keys).
 Note that this shouldn't be confused with isKeyDown, which is valid each frame that the user has the key down.
  - `void clearWindowBackground(Window win, Color color)` Clears the background with a color. Generally should be called each frame before drawing anything else.
  - `void setWireframeMode(Window win, Color color)` Enables or disables wireframe mode, which draws everything as lines.
