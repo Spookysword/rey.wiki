@@ -18,8 +18,8 @@
  - KEY_7
  - KEY_8
  - KEY_9
- - KEY_SEMICOLON  /* ; */
- - KEY_EQUAL  /* = */
+ - KEY_SEMICOLON
+ - KEY_EQUAL
  - KEY_A
  - KEY_B
  - KEY_C
@@ -50,8 +50,8 @@
  - KEY_BACKSLASH
  - KEY_RIGHT_BRACKET
  - KEY_GRAVE_ACCENT
- - KEY_WORLD_1 * non-US #1 *
- - KEY_WORLD_2 * non-US #2 *
+ - KEY_WORLD_1 ***non-US #1***
+ - KEY_WORLD_2 ***non-US #2***
 
 ## Function keys
  - KEY_ESCAPE
